@@ -108,7 +108,7 @@ export function HomeHero() {
                 transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
               >
                 <Image
-                  src="/images/hero-collage.png"
+                  src="/images/hero-collage.webp"
                   alt="African researchers at work: a scientist taking field notes, a researcher reviewing data, a lab scientist holding a test tube, and an engineer with a laptop"
                   width={1061}
                   height={1061}

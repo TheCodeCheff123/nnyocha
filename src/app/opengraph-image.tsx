@@ -9,7 +9,7 @@ export const contentType = "image/png";
 export default async function OpengraphImage() {
   const [logo, collage] = await Promise.all([
     readFile(join(process.cwd(), "public/images/logo-white.png")),
-    readFile(join(process.cwd(), "public/images/hero-collage.png")),
+    readFile(join(process.cwd(), "src/assets/og-collage.png")),
   ]);
   const logoSrc = `data:image/png;base64,${logo.toString("base64")}`;
   const collageSrc = `data:image/png;base64,${collage.toString("base64")}`;

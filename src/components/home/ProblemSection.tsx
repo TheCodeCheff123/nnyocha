@@ -44,7 +44,7 @@ export function ProblemSection() {
           >
             <m.div style={{ y, rotate }} className="relative h-full w-full">
               <Image
-                src="/images/microscope.png"
+                src="/images/microscope.webp"
                 alt="A laboratory microscope, representing the research Nnyocha helps bring to funders"
                 fill
                 sizes="(min-width: 1024px) 440px, 80vw"
