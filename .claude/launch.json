@@ -12,9 +12,10 @@
     },
     {
       "name": "nnyocha-static",
-      "runtimeExecutable": "node",
+      "runtimeExecutable": "npm",
       "runtimeArgs": [
-        "/private/tmp/claude-502/-Users-graphiccheff--claude-spares-spare-TYEVsy/d598a017-7c38-46fd-8ea6-ed2ea2fb91a4/scratchpad/static-server.mjs"
+        "run",
+        "preview"
       ],
       "port": 3200
     }
