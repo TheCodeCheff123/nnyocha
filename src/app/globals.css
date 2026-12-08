@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #0f1f08;
+  --color-forest-900: #172d0d;
+  --color-forest-800: #223f14;
+  --color-forest-700: #2e4a22;
+  --color-forest-600: #3d6b22;
+  --color-leaf-600: #4f8a2b;
+  --color-leaf-500: #62a83b;
+  --color-leaf-400: #7fbd57;
+  --color-leaf-100: #e3eed8;
+  --color-leaf-50: #f2f7ec;
+  --color-ember-600: #e44f00;
+  --color-ember-500: #ff5c00;
+  --color-ember-100: #ffe6d6;
+  --color-gold-500: #f2b705;
+  --color-gold-600: #d99f00;
+  --color-ink: #0b0f09;
+  --color-mute: #5b6557;
+  --color-line: #e7ebe3;
+
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: #ffffff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-leaf-400);
+    color: var(--color-forest-950);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ember-500);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+  font-stretch: 125%;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+@utility hero-surface {
+  background:
+    radial-gradient(120% 90% at 85% 100%, #4e9a26 0%, rgba(78, 154, 38, 0) 60%),
+    radial-gradient(80% 70% at 0% 0%, #0d1d06 0%, rgba(13, 29, 6, 0) 70%),
+    linear-gradient(135deg, #142a0b 0%, #1f4410 45%, #3b7a1d 100%);
+}
+
+@utility grid-lines {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@utility dashed-gold {
+  background-image:
+    repeating-linear-gradient(90deg, var(--color-gold-600) 0 10px, transparent 10px 18px),
+    repeating-linear-gradient(90deg, var(--color-gold-600) 0 10px, transparent 10px 18px),
+    repeating-linear-gradient(0deg, var(--color-gold-600) 0 10px, transparent 10px 18px),
+    repeating-linear-gradient(0deg, var(--color-gold-600) 0 10px, transparent 10px 18px);
+  background-size: 100% 2px, 100% 2px, 2px 100%, 2px 100%;
+  background-position: 0 0, 0 100%, 0 0, 100% 0;
+  background-repeat: no-repeat;
+}
+
+@utility prose-legal {
+  color: #2b3327;
+  font-size: 1rem;
+  line-height: 1.8;
+  & h2 {
+    font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+    font-stretch: 125%;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    color: var(--color-ink);
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    scroll-margin-top: 7rem;
+  }
+  & h3 {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--color-ink);
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+  }
+  & p {
+    margin-bottom: 1rem;
+  }
+  & ul {
+    list-style: disc;
+    padding-left: 1.4rem;
+    margin-bottom: 1.25rem;
+  }
+  & li {
+    margin-bottom: 0.4rem;
+  }
+  & li::marker {
+    color: var(--color-leaf-500);
+  }
+  & a {
+    color: var(--color-leaf-600);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  & strong {
+    color: var(--color-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
