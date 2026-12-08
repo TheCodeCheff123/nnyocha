@@ -1,18 +1,17 @@
 import type { NextConfig } from "next";
 
+/**
+ * Static export: `npm run build` writes the fully rendered site to ./out,
+ * ready for any static host (Cloudflare Pages, Netlify, S3, cPanel...).
+ * Cache Components / Partial Prefetching aren't supported with static export.
+ */
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+  trailingSlash: true, // about/index.html, so every static host serves /about/
   poweredByHeader: false,
-  async redirects() {
-    return [
-      { source: "/privacy", destination: "/privacy-policy", permanent: true },
-      { source: "/terms", destination: "/terms-and-conditions", permanent: true },
-      { source: "/terms-of-service", destination: "/terms-and-conditions", permanent: true },
-    ];
-  },
   images: {
-    formats: ["image/avif", "image/webp"],
+    // No image server in a static export; images are pre-compressed WebP/PNG.
+    unoptimized: true,
   },
   turbopack: {
     root: __dirname,

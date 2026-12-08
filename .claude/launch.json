@@ -1,6 +1,22 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "nnyocha", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 }
+    {
+      "name": "nnyocha",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "nnyocha-static",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/private/tmp/claude-502/-Users-graphiccheff--claude-spares-spare-TYEVsy/d598a017-7c38-46fd-8ea6-ed2ea2fb91a4/scratchpad/static-server.mjs"
+      ],
+      "port": 3200
+    }
   ]
 }

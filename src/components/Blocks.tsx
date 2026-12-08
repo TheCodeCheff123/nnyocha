@@ -96,7 +96,7 @@ export function Breadcrumbs({ items }: { items: { name: string; path: string }[]
           "@type": "ListItem",
           position: i + 1,
           name: it.name,
-          item: `${site.url}${it.path === "/" ? "" : it.path}`,
+          item: `${site.url}${it.path === "/" ? "/" : `${it.path}/`}`,
         })),
       }}
     />

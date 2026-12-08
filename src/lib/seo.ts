@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { site } from "./site";
 
 const ogImage = {
-  url: "/opengraph-image",
+  url: "/og.jpg",
   width: 1200,
   height: 630,
   alt: "Nnyocha: We connect research with funding & support",
